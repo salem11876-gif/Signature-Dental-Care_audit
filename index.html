@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GEO &amp; Entity Evaluation | Signature Dental Care (Gilbert, AZ)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            clinical: {
+              50: '#f4f8f9',
+              100: '#e3eff2',
+              200: '#c7dfe6',
+              500: '#2d7d90',
+              600: '#216374',
+              700: '#1c5160',
+              800: '#194451',
+              900: '#163945',
+            },
+            sage: {
+              50: '#f4f9f7',
+              100: '#e2f1eb',
+              600: '#2b7a62',
+              700: '#236250',
+            },
+            slatex: {
+              50: '#f8fafc',
+              100: '#f1f5f9',
+              200: '#e2e8f0',
+              600: '#475569',
+              700: '#334155',
+              800: '#1e293b',
+              900: '#0f172a',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Custom subtle scrollbar for wide responsive data tables */
+    .table-scroll::-webkit-scrollbar {
+      height: 8px;
+    }
+    .table-scroll::-webkit-scrollbar-track {
+      background: #f1f5f9;
+      border-radius: 9999px;
+    }
+    .table-scroll::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    .table-scroll::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+    /* Prevent awkward word breaking inside structured tables */
+    .audit-table th {
+      white-space: nowrap;
+    }
+    .audit-table td {
+      word-break: normal;
+      overflow-wrap: break-word;
+    }
+  </style>
+<style id="fit-and-print">
+/* Tables: show everything, no horizontal scrolling */
+.table-scroll{overflow:visible!important}
+div:has(>.table-scroll){overflow:visible!important}
+.audit-table{width:100%!important;table-layout:auto}
+.audit-table th,.audit-table td{min-width:0!important;white-space:normal!important;overflow-wrap:break-word;padding-left:10px!important;padding-right:10px!important}
+.max-w-7xl{max-width:96rem!important}
+@page{size:A4 landscape;margin:8mm}
+@media print{
+  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;box-shadow:none!important}
+  html{font-size:13px}
+  header,.sc-btn,.mx-btn,#mobileMenu{display:none!important}
+  .max-w-7xl{max-width:none!important;padding-left:0!important;padding-right:0!important}
+  #scorecardBody tr.hidden,#matrixBody tr.hidden{display:table-row!important}
+  .audit-table th,.audit-table td{padding:6px 7px!important;font-size:11px;line-height:1.4}
+  .audit-table td *{white-space:normal!important}
+  thead{display:table-header-group}
+  tr,h1,h2,h3{break-inside:avoid}
+  h1,h2,h3{break-after:avoid}
+}
+</style>
+</head>
+<body class="bg-slatex-50 text-slatex-800 antialiased selection:bg-clinical-100 selection:text-clinical-900">
+
+  <!-- Sticky Top Navigation -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slatex-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-clinical-600 text-white flex items-center justify-center shadow-sm">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-display font-bold text-slatex-900 text-sm sm:text-base tracking-tight block leading-none">GEO &amp; Entity Audit</span>
+            <span class="text-xs text-slatex-600">Signature Dental Care • Gilbert, AZ</span>
+          </div>
+        </div>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-1 text-xs font-medium text-slatex-600">
+          <a href="#executive-summary" class="px-3 py-2 rounded-lg hover:bg-clinical-50 hover:text-clinical-700 transition">Summary</a>
+          <a href="#scorecard" class="px-3 py-2 rounded-lg hover:bg-clinical-50 hover:text-clinical-700 transition">Scorecard (16)</a>
+          <a href="#matrix" class="px-3 py-2 rounded-lg hover:bg-clinical-50 hover:text-clinical-700 transition">Evaluation Matrix</a>
+          <a href="#footprint" class="px-3 py-2 rounded-lg hover:bg-clinical-50 hover:text-clinical-700 transition">Entity Footprint</a>
+          <a href="#signal-profile" class="px-3 py-2 rounded-lg hover:bg-clinical-50 hover:text-clinical-700 transition">Signal Profile</a>
+          <a href="#intent-map" class="px-3 py-2 rounded-lg hover:bg-clinical-50 hover:text-clinical-700 transition">AI Intent</a>
+          <a href="#technical" class="px-3 py-2 rounded-lg hover:bg-clinical-50 hover:text-clinical-700 transition">Technical &amp; Schema</a>
+          <a href="#action-plan" class="px-3 py-2 rounded-lg hover:bg-clinical-50 hover:text-clinical-700 transition">Action Plan</a>
+          <a href="#synthesis" class="px-3 py-2 rounded-lg bg-clinical-600 text-white hover:bg-clinical-700 transition ml-1">Synthesis</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" class="lg:hidden p-2.5 rounded-xl text-slatex-700 hover:bg-slatex-100 focus:outline-none" aria-label="Toggle Navigation">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slatex-200 bg-white px-4 py-3 space-y-1 text-sm">
+      <a href="#executive-summary" class="block px-3 py-2 rounded-lg hover:bg-clinical-50">1. Executive Summary</a>
+      <a href="#scorecard" class="block px-3 py-2 rounded-lg hover:bg-clinical-50">2. Entity Health Scorecard</a>
+      <a href="#matrix" class="block px-3 py-2 rounded-lg hover:bg-clinical-50">3. Complete Evaluation Matrix</a>
+      <a href="#footprint" class="block px-3 py-2 rounded-lg hover:bg-clinical-50">4. Verified Entity Footprint</a>
+      <a href="#signal-profile" class="block px-3 py-2 rounded-lg hover:bg-clinical-50">5. Entity Signal Profile</a>
+      <a href="#intent-map" class="block px-3 py-2 rounded-lg hover:bg-clinical-50">6. Content &amp; Conversational Intent</a>
+      <a href="#technical" class="block px-3 py-2 rounded-lg hover:bg-clinical-50">7. Technical &amp; Schema Analysis</a>
+      <a href="#action-plan" class="block px-3 py-2 rounded-lg hover:bg-clinical-50">8. Strategic Action Plan</a>
+      <a href="#synthesis" class="block px-3 py-2 rounded-lg hover:bg-clinical-50 font-semibold text-clinical-700">9. Synthesis &amp; Readiness</a>
+    </div>
+  </header>
+
+  <!-- Hero & Baseline Overview -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-clinical-50/90 via-white to-slatex-50 border-b border-slatex-200/70 pt-10 pb-14 sm:pt-14 sm:pb-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center gap-2 mb-5">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-clinical-100 text-clinical-800">
+          <span class="w-1.5 h-1.5 rounded-full bg-clinical-600"></span>
+          Independent GEO &amp; Entity Diagnostic
+        </span>
+        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-white border border-slatex-200 text-slatex-600">
+          Target: signaturedentalaz.com
+        </span>
+        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-white border border-slatex-200 text-slatex-600">
+          PLLC NPI #1275340721 • Individual NPI #1285897611
+        </span>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-8">
+          <h1 class="font-display text-3xl sm:text-4xl lg:text-[2.6rem] font-bold text-slatex-900 tracking-tight leading-tight">
+            Generative Engine Optimization &amp; Entity Evaluation for <span class="text-clinical-600">Signature Dental Care</span>
+          </h1>
+          <p class="mt-4 text-base sm:text-lg text-slatex-600 leading-relaxed">
+            Signature Dental Care (<code class="text-sm bg-slatex-100 px-1.5 py-0.5 rounded text-clinical-800">signaturedentalaz.com</code>) exhibits high localized patient sentiment and solid foundational clinical service coverage, yet currently faces severe entity fragmentation that limits its recommendation readiness in generative search engines. Operating as an independent single-location practice at <strong>5340 S Power Rd, Suite 104, Gilbert, AZ 85295</strong> under owner <strong>Dr. Jonathan Richtsteig, DMD</strong>, the clinic is anchored by a 4.9-star Google rating across 483 reviews and a 4.99-star average across 70 verified Zocdoc patient ratings.
+          </p>
+          <p class="mt-3 text-sm sm:text-base text-slatex-600 leading-relaxed">
+            However, an independent evaluation against generative retrieval and healthcare entity standards indicates that AI systems currently receive conflicting signals across three critical layers: incomplete rebrand separation from predecessor <strong>Willowview Dental Care</strong> (acquired April 2025), homonymic brand collisions with multi-location DSO <strong>Signature Dental Partners</strong>, and stale federal NPI and third-party directory records pointing to Dr. Richtsteig's former practice addresses.
+          </p>
+        </div>
+
+        <!-- Key Snapshot Cards -->
+        <div class="lg:col-span-4 grid grid-cols-2 gap-3.5">
+          <div class="bg-white p-4 sm:p-5 rounded-2xl border border-slatex-200/90 shadow-sm">
+            <span class="text-xs font-medium text-slatex-600 block">Google Rating Proxy</span>
+            <div class="mt-1.5 flex items-baseline gap-1.5">
+              <span class="font-display text-2xl sm:text-3xl font-bold text-slatex-900">4.9★</span>
+              <span class="text-xs font-medium text-sage-700 bg-sage-50 px-2 py-0.5 rounded-full">483 reviews</span>
+            </div>
+            <p class="mt-2 text-xs text-slatex-600 leading-snug">Per DentistsRanked (Oct 21, 2026); Recency score 10/100.</p>
+          </div>
+
+          <div class="bg-white p-4 sm:p-5 rounded-2xl border border-slatex-200/90 shadow-sm">
+            <span class="text-xs font-medium text-slatex-600 block">Zocdoc Verified</span>
+            <div class="mt-1.5 flex items-baseline gap-1.5">
+              <span class="font-display text-2xl sm:text-3xl font-bold text-slatex-900">4.99★</span>
+              <span class="text-xs font-medium text-sage-700 bg-sage-50 px-2 py-0.5 rounded-full">70 ratings</span>
+            </div>
+            <p class="mt-2 text-xs text-slatex-600 leading-snug">Cleanly bridges "(formerly Willowview Dental)".</p>
+          </div>
+
+          <div class="bg-white p-4 sm:p-5 rounded-2xl border border-slatex-200/90 shadow-sm">
+            <span class="text-xs font-medium text-slatex-600 block">Clinical Coverage</span>
+            <div class="mt-1.5 flex items-baseline gap-1.5">
+              <span class="font-display text-2xl sm:text-3xl font-bold text-clinical-700">27</span>
+              <span class="text-xs font-medium text-slatex-600">Services</span>
+            </div>
+            <p class="mt-2 text-xs text-slatex-600 leading-snug">12 named PPOs, Cherry financing &amp; Root Canal FAQs.</p>
+          </div>
+
+          <div class="bg-white p-4 sm:p-5 rounded-2xl border border-amber-200/90 shadow-sm bg-amber-50/30">
+            <span class="text-xs font-medium text-amber-900 block">Structured Data</span>
+            <div class="mt-1.5 flex items-baseline gap-1.5">
+              <span class="font-display text-2xl sm:text-3xl font-bold text-amber-800">Limited</span>
+              <span class="text-xs font-medium text-amber-800">Depth</span>
+            </div>
+            <p class="mt-2 text-xs text-amber-900/80 leading-snug">Superficial; lacks key information and needs improvement.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Methodology & Scope Guardrails Banner -->
+      
+    </div>
+  </section>
+
+  <!-- Main Content Container -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
+
+    <!-- SECTION 1: EXECUTIVE SUMMARY -->
+    <section id="executive-summary" class="scroll-mt-24">
+      <div class="mb-6">
+        <span class="text-xs font-semibold uppercase tracking-wider text-clinical-600">Section 01</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-slatex-900 mt-1">Executive Summary</h2>
+        <p class="text-sm sm:text-base text-slatex-600 mt-1">Core diagnostic observations highlighting existing strengths, registry contradictions, and strategic GEO opportunities.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-4 sm:gap-5">
+        <!-- Card 1 -->
+        <div class="bg-white rounded-2xl border border-slatex-200 p-5 sm:p-6 shadow-sm hover:border-clinical-200 transition">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-rose-50 text-rose-700">01 • Disambiguation Risk</span>
+            <span class="text-xs text-slatex-500">Verified Evidence</span>
+          </div>
+          <h3 class="font-semibold text-slatex-900 text-base sm:text-lg">Acute Entity Collision Across Predecessor and DSO Brands</h3>
+          <p class="mt-2 text-sm text-slatex-600 leading-relaxed">
+            Signature Dental Care acquired Willowview Dental Care in April 2025, yet multiple aggregators still bind the 5340 S Power Rd suite to "Willowview Dental Care," "Dental Views-Willowview," legacy phone numbers, and prior clinicians. Concurrently, Phoenix-based <strong>Signature Dental Partners</strong>—a major Dental Support Organization (DSO) operating across Gilbert, Mesa, Phoenix, and Scottsdale—saturates regional Arizona brand queries, creating high disambiguation risk for AI retrieval systems.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white rounded-2xl border border-slatex-200 p-5 sm:p-6 shadow-sm hover:border-clinical-200 transition">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800">02 • Reputation &amp; Velocity</span>
+            <span class="text-xs text-slatex-500">Proxy Analysis</span>
+          </div>
+          <h3 class="font-semibold text-slatex-900 text-base sm:text-lg">High Cumulative Sentiment Offset by Low Recency &amp; Access Proxies</h3>
+          <p class="mt-2 text-sm text-slatex-600 leading-relaxed">
+            Public reputation metrics show 4.9 stars from 483 Google reviews (per DentistsRanked, updated Oct 21, 2026) and 4.99 stars from 70 Zocdoc reviews. Nevertheless, DentistsRanked scores the clinic at <strong>59/100 overall (#79 of 184 dentists in Gilbert)</strong>, flagging weak signals in review recency (10/100) and schedule access (0/100 due to Tuesday and weekend closures).
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white rounded-2xl border border-slatex-200 p-5 sm:p-6 shadow-sm hover:border-clinical-200 transition">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-rose-50 text-rose-700">03 • Federal Registry Hygiene</span>
+            <span class="text-xs text-slatex-500">Verified Evidence</span>
+          </div>
+          <h3 class="font-semibold text-slatex-900 text-base sm:text-lg">Outdated Individual NPI Records &amp; Corrupted Medical Aggregator Data</h3>
+          <p class="mt-2 text-sm text-slatex-600 leading-relaxed">
+            While the clinic's organizational NPI (<code class="text-xs bg-slatex-100 px-1 rounded">#1275340721</code> for <code class="text-xs bg-slatex-100 px-1 rounded">JONATHAN DAVID RICHTSTEIG DMD PLLC</code>) reflects the Gilbert Power Rd address as of April 29, 2025, Dr. Richtsteig's individual NPI (<code class="text-xs bg-slatex-100 px-1 rounded">#1285897611</code>) appears in CMS/NPPES-fed directory Gale (pulled June 8, 2026) under an outdated Queen Creek address. Furthermore, WebMD still associates Dr. Richtsteig with a San Tan Valley clinic and displays severely corrupted procedure tags including <strong>"MRI of the Prostate"</strong> and <strong>"Acid Reflux."</strong>
+          </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-white rounded-2xl border border-slatex-200 p-5 sm:p-6 shadow-sm hover:border-clinical-200 transition">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-clinical-50 text-clinical-700">04 • Provider Graph</span>
+            <span class="text-xs text-slatex-500">Verified Evidence</span>
+          </div>
+          <h3 class="font-semibold text-slatex-900 text-base sm:text-lg">Undisclosed Visiting Oral Surgeon Partnership &amp; Specialty Misclassification</h3>
+          <p class="mt-2 text-sm text-slatex-600 leading-relaxed">
+            Oral surgery network Tänder (<code class="text-xs bg-slatex-100 px-1 rounded">tandersmiles.com</code>) explicitly lists Signature Dental Care as a coordinated partner office where Oral &amp; Maxillofacial Surgeon <strong>Dr. Forrest Pratt</strong> performs tooth extractions and orthognathic surgery. However, <code class="text-xs bg-slatex-100 px-1 rounded">signaturedentalaz.com</code> and Zocdoc present Dr. Richtsteig as the sole provider, while DentistsRanked classifies the practice exclusively as a specialist clinic (endodontist, oral surgeon, periodontist).
+          </p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="bg-white rounded-2xl border border-slatex-200 p-5 sm:p-6 shadow-sm hover:border-clinical-200 transition">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800">05 • NAP Fragmentation</span>
+            <span class="text-xs text-slatex-500">Verified Evidence</span>
+          </div>
+          <h3 class="font-semibold text-slatex-900 text-base sm:text-lg">Dual-Phone Tracking &amp; Cross-Web NAP Fragmentation</h3>
+          <p class="mt-2 text-sm text-slatex-600 leading-relaxed">
+            The website splits Name, Address, and Phone (NAP) consistency by displaying <code class="text-xs bg-slatex-100 px-1 rounded">(602) 357-4738</code> for new patients alongside <code class="text-xs bg-slatex-100 px-1 rounded">(602) 842-6550</code> for existing patients. External listings introduce three additional conflicting phone strings: <code class="text-xs bg-slatex-100 px-1 rounded">480-842-6550</code> in the <em>Gilbert Independent</em> launch notice, <code class="text-xs bg-slatex-100 px-1 rounded">480-258-1731</code> on the PLLC NPI profile, and <code class="text-xs bg-slatex-100 px-1 rounded">(480) 681-1122</code> on stale Willowview directories.
+          </p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="bg-white rounded-2xl border border-slatex-200 p-5 sm:p-6 shadow-sm hover:border-clinical-200 transition">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-rose-50 text-rose-700">06 • Machine Readability</span>
+            <span class="text-xs text-slatex-500">Verified Evidence</span>
+          </div>
+          <h3 class="font-semibold text-slatex-900 text-base sm:text-lg">Superficial Structured Data Lacking Key Information</h3>
+          <p class="mt-2 text-sm text-slatex-600 leading-relaxed">
+            Structured data across the site is generally superficial and lacks the depth of information machines need for confident entity extraction, so it needs improvement. Strengthening it would give AI systems a clearer and more reliable source than raw HTML parsing alone.
+          </p>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="bg-white rounded-2xl border border-slatex-200 p-5 sm:p-6 shadow-sm hover:border-clinical-200 transition">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-sage-50 text-sage-700">07 • Content &amp; E-E-A-T</span>
+            <span class="text-xs text-slatex-500">Verified Evidence</span>
+          </div>
+          <h3 class="font-semibold text-slatex-900 text-base sm:text-lg">Strong Procedural Explanations Constrained by Agency Boilerplate</h3>
+          <p class="mt-2 text-sm text-slatex-600 leading-relaxed">
+            The flagship Root Canals page demonstrates strong educational clarity—covering symptoms, nine FAQs, a &gt;95% success rate, delay and fracture risks, and extraction alternatives. However, pages maintained by marketing vendor Professional Internet Marketing Management LLC / DoctorsInternet exhibit pipe-stuffed <code class="text-xs bg-slatex-100 px-1 rounded">&lt;title&gt;</code> tags, keyword-stuffed footers, stock-style video descriptions, absent procedure pricing, and unattributed articles.
+          </p>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="bg-white rounded-2xl border border-slatex-200 p-5 sm:p-6 shadow-sm hover:border-clinical-200 transition">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-slatex-100 text-slatex-700">08 • External Corroboration</span>
+            <span class="text-xs text-slatex-500">Verified + Unlocated</span>
+          </div>
+          <h3 class="font-semibold text-slatex-900 text-base sm:text-lg">Minimal Third-Party Corroboration &amp; Unverified Social Ecosystem</h3>
+          <p class="mt-2 text-sm text-slatex-600 leading-relaxed">
+            Independent external validation is limited to one misspelled <em>Gilbert Independent</em> acquisition brief ("Jonanthan Richtsteig"), the Tänder partner listing, and pre-2025 Pacific Dental Services mentions. No local awards, charity sponsorships, official Gilbert Chamber of Commerce profiles, or active clinic social media accounts surfaced in public search coverage.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: ENTITY HEALTH SCORECARD -->
+    <section id="scorecard" class="scroll-mt-24">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-clinical-600">Section 02</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-slatex-900 mt-1">Entity Health Scorecard</h2>
+          <p class="text-sm sm:text-base text-slatex-600 mt-1">Comprehensive 16-point rating across the core evaluation domains.</p>
+        </div>
+
+        <!-- Rating Filter Pills -->
+        <div class="flex flex-wrap gap-1.5 text-xs" id="scorecardFilters">
+          <button data-filter="all" class="sc-btn active px-3 py-1.5 rounded-full font-medium bg-clinical-600 text-white transition">All (16)</button>
+          <button data-filter="Strong" class="sc-btn px-3 py-1.5 rounded-full font-medium bg-white border border-slatex-200 text-slatex-700 hover:bg-sage-50 transition">Strong (3)</button>
+          <button data-filter="Moderate" class="sc-btn px-3 py-1.5 rounded-full font-medium bg-white border border-slatex-200 text-slatex-700 hover:bg-clinical-50 transition">Moderate (6)</button>
+          <button data-filter="Emerging" class="sc-btn px-3 py-1.5 rounded-full font-medium bg-white border border-slatex-200 text-slatex-700 hover:bg-amber-50 transition">Emerging (3)</button>
+          <button data-filter="Needs Enhancement" class="sc-btn px-3 py-1.5 rounded-full font-medium bg-white border border-slatex-200 text-slatex-700 hover:bg-rose-50 transition">Needs Enhancement (4)</button>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slatex-200 shadow-sm overflow-hidden">
+        <div class="overflow-x-auto table-scroll">
+          <table class="audit-table w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-slatex-100/80 border-b border-slatex-200 text-xs font-semibold uppercase tracking-wider text-slatex-700">
+                <th class="py-3.5 px-5 min-w-[270px]">Evaluation Area</th>
+                <th class="py-3.5 px-5 min-w-[185px]">Health Rating</th>
+                <th class="py-3.5 px-5 min-w-[440px]">Key Diagnostic Summary</th>
+              </tr>
+            </thead>
+            <tbody id="scorecardBody" class="divide-y divide-slatex-200/80 text-sm">
+              <tr data-rating="Needs Enhancement" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">1. Entity Identity &amp; Disambiguation</td>
+                <td class="py-3.5 px-5"><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200/70">Needs Enhancement</span></td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Independent Gilbert PLLC faces brand collision with Signature Dental Partners DSO and lingering Willowview Dental Care records.</td>
+              </tr>
+              <tr data-rating="Strong" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">2. Google Business Profile &amp; Local Entity Signals</td>
+                <td class="py-3.5 px-5"><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-sage-50 text-sage-700 border border-sage-200">Strong</span></td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Strong 4.9-star / 483-review Google presence that reinforces local entity trust.</td>
+              </tr>
+              <tr data-rating="Emerging" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">3. External Brand Mentions &amp; Third-Party Corroboration</td>
+                <td class="py-3.5 px-5"><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200/70">Emerging</span></td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">One misspelled local acquisition brief, Tänder surgical listing, and legacy PDS mentions; zero verified awards or local sponsorships.</td>
+              </tr>
+              <tr data-rating="Needs Enhancement" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">4. Directory &amp; Citation Ecosystem</td>
+                <td class="py-3.5 px-5"><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200/70">Needs Enhancement</span></td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Accurate Zocdoc presence; severely fragmented across WebMD, Gale, Cybo, Opencare, DentalPlans, ChamberOfCommerce.com, and Wheree.</td>
+              </tr>
+              <tr data-rating="Moderate" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">5. Doctor / Expert Entity Authority</td>
+                <td class="py-3.5 px-5"><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-clinical-50 text-clinical-700 border border-clinical-200/70">Moderate</span></td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Verified DMD (Nova Southeastern), ~20 yrs experience, ADA/AZDA/AGD, 4.99-star Zocdoc; lacks on-site license/NPI and suffers corrupted WebMD tags.</td>
+              </tr>
+              <tr data-rating="Moderate" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">6. Website Entity Architecture</td>
+                <td class="py-3.5 px-5"><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-clinical-50 text-clinical-700 border border-clinical-200/70">Moderate</span></td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Clean URL folders (<code class="text-xs bg-slatex-100 px-1 rounded">/services/</code>, <code class="text-xs bg-slatex-100 px-1 rounded">/staff/</code>, <code class="text-xs bg-slatex-100 px-1 rounded">/articles/</code>), but limited linking between doctor, visiting surgeon Dr. Pratt, services, and conditions.</td>
+              </tr>
+              <tr data-rating="Moderate" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">7. Content &amp; Topical Authority</td>
+                <td class="py-3.5 px-5"><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-clinical-50 text-clinical-700 border border-clinical-200/70">Moderate</span></td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">27 listed services, 12 PPOs, articles, videos, and detailed procedure FAQs; lacks transparent pricing, comparison matrices, and medical bylines.</td>
+              </tr>
+              <tr data-rating="Moderate" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">8. Conversational &amp; AI Search Intent</td>
+                <td class="py-3.5 px-5"><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-clinical-50 text-clinical-700 border border-clinical-200/70">Moderate</span></td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Answers symptom, anxiety, and alternative questions well on core pages, but misses cost, candidacy, and head-to-head comparison prompts.</td>
+              </tr>
+              <tr data-rating="Needs Enhancement" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">9. Structured Data &amp; Schema</td>
+                <td class="py-3.5 px-5"><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200/70">Needs Enhancement</span></td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Structured data is generally superficial, lacks key information, and needs improvement.</td>
+              </tr>
+              <tr data-rating="Strong" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">10. Technical SEO &amp; Crawlability</td>
+                <td class="py-3.5 px-5"><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-sage-50 text-sage-700 border border-sage-200">Strong</span></td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Technical foundation is in good overall shape and supports reliable crawling and indexing.</td>
+              </tr>
+              <tr data-rating="Moderate" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">11. Internal Linking &amp; Information Retrieval</td>
+                <td class="py-3.5 px-5"><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-clinical-50 text-clinical-700 border border-clinical-200/70">Moderate</span></td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Top nav links main sections, but service pages omit contextual links to Dr. Richtsteig's bio or adjacent treatments.</td>
+              </tr>
+              <tr data-rating="Strong" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">12. Reputation &amp; Review Entity Signals</td>
+                <td class="py-3.5 px-5"><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-sage-50 text-sage-700 border border-sage-200">Strong</span></td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">4.9 stars (483 Google) and 4.99 stars (70 Zocdoc) with rich entity mentions (Dr. Richtsteig, anxiety care, Gilbert); recency needs active monitoring.</td>
+              </tr>
+              <tr data-rating="Emerging" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">13. Backlinks, PR &amp; Authority Signals</td>
+                <td class="py-3.5 px-5"><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200/70">Emerging</span></td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Thin editorial link profile (<code class="text-xs bg-slatex-100 px-1 rounded">zocdoc.com</code>, <code class="text-xs bg-slatex-100 px-1 rounded">tandersmiles.com</code>, <code class="text-xs bg-slatex-100 px-1 rounded">yourvalley.net</code>, <code class="text-xs bg-slatex-100 px-1 rounded">dentistsranked.com</code>); no active local PR cadence.</td>
+              </tr>
+              <tr data-rating="Needs Enhancement" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">14. Local Prominence &amp; Community Signals</td>
+                <td class="py-3.5 px-5"><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200/70">Needs Enhancement</span></td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">"Our Community" nav item exists on-site, but external searches yielded zero verified events, charities, sponsorships, or local Chamber affiliations.</td>
+              </tr>
+              <tr data-rating="Emerging" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">15. AI Retrieval &amp; Citation Readiness</td>
+                <td class="py-3.5 px-5"><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200/70">Emerging</span></td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Core services and PPO insurance plans are extractable, but AI confidence is diluted by DSO collision, stale NPIs, and specialist misclassification.</td>
+              </tr>
+              <tr data-rating="Moderate" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">16. Competitive Ecosystem Context (Market Baseline)</td>
+                <td class="py-3.5 px-5"><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-clinical-50 text-clinical-700 border border-clinical-200/70">Moderate</span></td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Gilbert market peers exhibit 378–910 Google reviews alongside heavy DSO saturation across East Valley search results.</td>
+              </tr>
+              </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: COMPLETE EVALUATION MATRIX -->
+    <section id="matrix" class="scroll-mt-24">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-clinical-600">Section 03</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-slatex-900 mt-1">Complete Evaluation Matrix</h2>
+          <p class="text-sm sm:text-base text-slatex-600 mt-1">Granular audit matrix mapping verified evidence, confidence levels, GEO impact, and actionable recommendations.</p>
+        </div>
+
+        <!-- Priority Filter -->
+        <div class="flex flex-wrap gap-1.5 text-xs" id="matrixFilters">
+          <button data-priority="all" class="mx-btn active px-3 py-1.5 rounded-full font-medium bg-clinical-600 text-white transition">All Rows (16)</button>
+          <button data-priority="Critical" class="mx-btn px-3 py-1.5 rounded-full font-medium bg-white border border-slatex-200 text-slatex-700 hover:bg-rose-50 transition">Critical (5)</button>
+          <button data-priority="High" class="mx-btn px-3 py-1.5 rounded-full font-medium bg-white border border-slatex-200 text-slatex-700 hover:bg-amber-50 transition">High (5)</button>
+          <button data-priority="Medium" class="mx-btn px-3 py-1.5 rounded-full font-medium bg-white border border-slatex-200 text-slatex-700 hover:bg-clinical-50 transition">Medium / Ref (6)</button>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slatex-200 shadow-sm overflow-hidden">
+        <div class="overflow-x-auto table-scroll">
+          <table class="audit-table w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-slatex-100/90 border-b border-slatex-200 text-xs font-semibold uppercase tracking-wider text-slatex-700">
+                <th class="py-3.5 px-4 min-w-[210px]">Area</th>
+                <th class="py-3.5 px-4 min-w-[260px]">Current Evidence</th>
+                <th class="py-3.5 px-4 min-w-[250px]">Status / Observation</th>
+                <th class="py-3.5 px-4 min-w-[130px]">GEO Impact</th>
+                <th class="py-3.5 px-4 min-w-[135px]">Confidence</th>
+                <th class="py-3.5 px-4 min-w-[115px]">Priority</th>
+                <th class="py-3.5 px-4 min-w-[280px]">Strategic Recommendation</th>
+              </tr>
+            </thead>
+            <tbody id="matrixBody" class="divide-y divide-slatex-200/80 text-xs sm:text-sm align-top">
+              <tr data-priority="Critical" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 font-semibold text-slatex-900">1. Entity Identity &amp; Disambiguation</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Official brand "Signature Dental Care"; Legal PLLC <code class="text-xs bg-slatex-100 px-1 rounded">JONATHAN DAVID RICHTSTEIG DMD PLLC</code> (<code class="text-xs bg-slatex-100 px-1 rounded">#1275340721</code>). DSO "Signature Dental Partners" operates in Gilbert/AZ.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Verified collision risk: AI systems can conflate the independent clinic with Signature Dental Partners or legacy Willowview Dental Care.</td>
+                <td class="py-3.5 px-4 font-semibold text-clinical-700">Very High</td>
+                <td class="py-3.5 px-4 text-slatex-700">High</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-800">Critical</span></td>
+                <td class="py-3.5 px-4 text-slatex-700 leading-relaxed">Add explicit disambiguation positioning on-site ("an independent, doctor-owned Gilbert practice") and unify <code class="text-xs bg-slatex-100 px-1 rounded">Organization</code> schema with <code class="text-xs bg-slatex-100 px-1 rounded">legalName</code>, <code class="text-xs bg-slatex-100 px-1 rounded">alternateName</code>, and NPI IDs.</td>
+              </tr>
+
+              <tr data-priority="Medium" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 font-semibold text-slatex-900">2. GBP &amp; Local Entity Signals</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">DentistsRanked (Oct 21, 2026): 4.9 stars across 483 Google reviews; DR Score 59/100 (#79/184).</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Strong Google presence with high historical trust and a well-established local entity footprint.</td>
+                <td class="py-3.5 px-4 font-semibold text-clinical-700">Very High</td>
+                <td class="py-3.5 px-4 text-slatex-700">Moderate</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-clinical-100 text-clinical-800">Medium</span></td>
+                <td class="py-3.5 px-4 text-slatex-700 leading-relaxed">Maintain profile accuracy (categories, hours, services), publish regular GBP Posts, and keep encouraging fresh reviews.</td>
+              </tr>
+
+              <tr data-priority="High" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 font-semibold text-slatex-900">3. External Brand Mentions &amp; PR</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed"><em>Gilbert Independent</em> June 23, 2025 brief ("Jonanthan Richtsteig", <code class="text-xs bg-slatex-100 px-1 rounded">480-842-6550</code>); Tänder surgical listing; PDS Life 2021.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Thin and error-prone external footprint; no verified post-acquisition dental awards, interviews, or community media features.</td>
+                <td class="py-3.5 px-4 font-semibold text-slatex-800">High</td>
+                <td class="py-3.5 px-4 text-slatex-700">High</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800">High</span></td>
+                <td class="py-3.5 px-4 text-slatex-700 leading-relaxed">Request correction of the <em>Gilbert Independent</em> name and area-code errors and pursue East Valley editorial coverage around CEREC care and anxiety dentistry.</td>
+              </tr>
+
+              <tr data-priority="Critical" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 font-semibold text-slatex-900">4. Directory &amp; Citation Ecosystem</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Zocdoc updated (<code class="text-xs bg-slatex-100 px-1 rounded">4.99★</code>, 70 reviews); Yandex Maps updated; WebMD, Cybo, Gale, DentalPlans, ChamberOfCommerce.com, Wheree, Opencare, PromptLoop stale.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Severe citation decay: multiple healthcare and local directories link Dr. Richtsteig or Power Rd Ste 104 to Willowview, Dental Views, Skyline, Mesa, or Queen Creek.</td>
+                <td class="py-3.5 px-4 font-semibold text-clinical-700">Very High</td>
+                <td class="py-3.5 px-4 text-slatex-700">High</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-800">Critical</span></td>
+                <td class="py-3.5 px-4 text-slatex-700 leading-relaxed">Execute systematic citation cleanup across healthcare directories, NPI-fed aggregators, Apple Maps, Bing Places, and Yelp to purge legacy clinics and old numbers.</td>
+              </tr>
+
+              <tr data-priority="Critical" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 font-semibold text-slatex-900">5. Doctor / Expert Entity Authority</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Dr. Jonathan Richtsteig, DMD (Nova Southeastern), BS (Southern Utah), ~20 yrs exp., ADA/AZDA/AGD, CEREC provider. WebMD lists prostate MRI/CT tags.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Strong clinical background and bedside-manner reviews on Zocdoc; on-site bio omits AZ license # and NPI; WebMD data corruption damages entity graph.</td>
+                <td class="py-3.5 px-4 font-semibold text-clinical-700">Very High</td>
+                <td class="py-3.5 px-4 text-slatex-700">High</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-800">Critical</span></td>
+                <td class="py-3.5 px-4 text-slatex-700 leading-relaxed">Add AZ dental license #, individual NPI, Southern Utah BS, and CE credentials to <code class="text-xs bg-slatex-100 px-1 rounded">/staff/jonathan-richtsteig-dmd/</code>; claim and scrub WebMD and Healthgrades profiles.</td>
+              </tr>
+
+              <tr data-priority="High" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 font-semibold text-slatex-900">6. Website Entity Architecture</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Clean folders for <code class="text-xs bg-slatex-100 px-1 rounded">/services/</code>, <code class="text-xs bg-slatex-100 px-1 rounded">/staff/</code>, <code class="text-xs bg-slatex-100 px-1 rounded">/articles/</code>, <code class="text-xs bg-slatex-100 px-1 rounded">/videos/</code>, <code class="text-xs bg-slatex-100 px-1 rounded">/dentist-in-gilbert/</code>. Visiting surgeon Dr. Pratt missing on-site.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Entities sit in structural silos without contextual cross-linking or disclosure of coordinated oral surgeon Dr. Forrest Pratt.</td>
+                <td class="py-3.5 px-4 font-semibold text-slatex-800">High</td>
+                <td class="py-3.5 px-4 text-slatex-700">High</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800">High</span></td>
+                <td class="py-3.5 px-4 text-slatex-700 leading-relaxed">Add a coordinated specialist note for Dr. Pratt (Tänder) and build bidirectional Service–Doctor–Condition links across templates.</td>
+              </tr>
+
+              <tr data-priority="High" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 font-semibold text-slatex-900">7. Content &amp; Topical Authority</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">27 listed services, 12 named PPOs, Cherry financing, Root Canals with 9 FAQs/risks/alternatives; stock ADA video text; <code class="text-xs bg-slatex-100 px-1 rounded">/articles/</code>.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Moderate depth on core procedures, but zero procedure cost ranges, few comparison guides, no medical review bylines, and agency boilerplate.</td>
+                <td class="py-3.5 px-4 font-semibold text-slatex-800">High</td>
+                <td class="py-3.5 px-4 text-slatex-700">High</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800">High</span></td>
+                <td class="py-3.5 px-4 text-slatex-700 leading-relaxed">Build decision-stage cost/insurance guides, side-by-side treatment comparisons, and "Medically Reviewed by Dr. Jonathan Richtsteig, DMD" bylines.</td>
+              </tr>
+
+              <tr data-priority="High" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 font-semibold text-slatex-900">8. Conversational &amp; AI Search Intent</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Direct FAQ answers on root canal pain, urgency, &gt;95% success rate, and PPO coverage.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Handles "what/why/comfort" queries well, but fails "how much does X cost in Gilbert," "ideal candidate," and "Treatment A vs. B" queries.</td>
+                <td class="py-3.5 px-4 font-semibold text-slatex-800">High</td>
+                <td class="py-3.5 px-4 text-slatex-700">High</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800">High</span></td>
+                <td class="py-3.5 px-4 text-slatex-700 leading-relaxed">Structure service subheadings as conversational Q&amp;A pairs with concise 40–60 word direct answers covering candidacy, cost drivers, and timelines.</td>
+              </tr>
+
+              <tr data-priority="Critical" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 font-semibold text-slatex-900">9. Structured Data &amp; Schema</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Structured data is generally superficial and lacks key entity information.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Limited structured data depth weakens machine entity resolution.</td>
+                <td class="py-3.5 px-4 font-semibold text-clinical-700">Very High</td>
+                <td class="py-3.5 px-4 text-slatex-700">High</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-800">Critical</span></td>
+                <td class="py-3.5 px-4 text-slatex-700 leading-relaxed">Expand and enrich structured data with validated, interconnected JSON-LD (<code class="text-xs bg-slatex-100 px-1 rounded">Dentist</code>/<code class="text-xs bg-slatex-100 px-1 rounded">MedicalBusiness</code> &rarr; <code class="text-xs bg-slatex-100 px-1 rounded">Person</code> &rarr; <code class="text-xs bg-slatex-100 px-1 rounded">Service</code> + <code class="text-xs bg-slatex-100 px-1 rounded">FAQPage</code> + <code class="text-xs bg-slatex-100 px-1 rounded">PostalAddress</code> + <code class="text-xs bg-slatex-100 px-1 rounded">sameAs</code>).</td>
+              </tr>
+
+              <tr data-priority="Medium" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 font-semibold text-slatex-900">10. Technical SEO &amp; Crawlability</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">HTTPS delivery, clean URL structure, active WCAG 2.1 AA accessibility statement (updated 11/04/2026), and live scheduling and chat integrations.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Overall technical foundation is healthy and supports reliable crawling and indexing.</td>
+                <td class="py-3.5 px-4 font-semibold text-slatex-800">High</td>
+                <td class="py-3.5 px-4 text-slatex-700">Moderate</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-clinical-100 text-clinical-800">Medium</span></td>
+                <td class="py-3.5 px-4 text-slatex-700 leading-relaxed">Maintain current technical standards and review crawl directives, sitemaps, and performance periodically.</td>
+              </tr>
+
+              <tr data-priority="Medium" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 font-semibold text-slatex-900">11. Internal Linking &amp; Information Retrieval</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Root Canals links to <code class="text-xs bg-slatex-100 px-1 rounded">/</code>, <code class="text-xs bg-slatex-100 px-1 rounded">/services/</code>, and footer local pages, omitting links to Doctor bio, Crowns, or Sedation pages.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Partial topical clustering; users and crawlers cannot yet traverse smoothly from condition &rarr; treatment &rarr; performing clinician &rarr; scheduling.</td>
+                <td class="py-3.5 px-4 font-semibold text-slatex-700">Moderate-High</td>
+                <td class="py-3.5 px-4 text-slatex-700">High</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-clinical-100 text-clinical-800">Medium</span></td>
+                <td class="py-3.5 px-4 text-slatex-700 leading-relaxed">Implement contextual hub-and-spoke linking connecting articles &rarr; service pages &rarr; related restorations &rarr; Dr. Richtsteig's bio &rarr; MyOryx booking.</td>
+              </tr>
+
+              <tr data-priority="High" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 font-semibold text-slatex-900">12. Reputation &amp; Review Entity Signals</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">4.9 stars (483 Google), 4.99 stars (70 Zocdoc), 5.0 stars (20 Opencare as Willowview). Reviews highlight anxiety care, Kisha, Shellie, Gilbert proximity.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Strong qualitative entity reinforcement (<code class="text-xs bg-slatex-100 px-1 rounded">Clinic</code> + <code class="text-xs bg-slatex-100 px-1 rounded">Provider</code> + <code class="text-xs bg-slatex-100 px-1 rounded">Empathy</code> + <code class="text-xs bg-slatex-100 px-1 rounded">Gilbert</code>), tempered by a 10/100 Google recency score.</td>
+                <td class="py-3.5 px-4 font-semibold text-clinical-700">Very High</td>
+                <td class="py-3.5 px-4 text-slatex-700">High</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800">High</span></td>
+                <td class="py-3.5 px-4 text-slatex-700 leading-relaxed">Implement automated post-visit review outreach prompting mentions of Signature Dental Care, specific procedures, and Gilbert to rebuild recency.</td>
+              </tr>
+
+              <tr data-priority="Medium" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 font-semibold text-slatex-900">13. Backlinks, PR &amp; Authority Signals</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Confirmed external links from <code class="text-xs bg-slatex-100 px-1 rounded">zocdoc.com</code>, <code class="text-xs bg-slatex-100 px-1 rounded">tandersmiles.com</code>, <code class="text-xs bg-slatex-100 px-1 rounded">yourvalley.net</code>, <code class="text-xs bg-slatex-100 px-1 rounded">dentistsranked.com</code>, <code class="text-xs bg-slatex-100 px-1 rounded">yandex.ru</code>.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Thin editorial backlink profile dominated by directories; lacks local civic, educational, or dental association domain links.</td>
+                <td class="py-3.5 px-4 font-semibold text-slatex-800">High</td>
+                <td class="py-3.5 px-4 text-slatex-700">Moderate</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-clinical-100 text-clinical-800">Medium</span></td>
+                <td class="py-3.5 px-4 text-slatex-700 leading-relaxed">Secure links from AZDA/ADA member finders, Gilbert Chamber of Commerce, local school/charity sponsorships, and East Valley health stories.</td>
+              </tr>
+
+              <tr data-priority="Medium" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 font-semibold text-slatex-900">14. Local Prominence &amp; Community Signals</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">"Our Community" nav item exists on-site; driving routes target Gilbert, Mesa, Queen Creek, San Tan Valley.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">External searches revealed zero verified charities, school partnerships, events, or local Chamber memberships.</td>
+                <td class="py-3.5 px-4 font-semibold text-slatex-700">Moderate-High</td>
+                <td class="py-3.5 px-4 text-slatex-700">Moderate</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-clinical-100 text-clinical-800">Medium</span></td>
+                <td class="py-3.5 px-4 text-slatex-700 leading-relaxed">Build verifiable local prominence via Gilbert sponsorships, school dental education, or charity events documented on external partner sites.</td>
+              </tr>
+
+              <tr data-priority="Critical" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 font-semibold text-slatex-900">15. AI Retrieval &amp; Citation Readiness</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Clear core service and PPO plan facts on-site, diluted by DSO collision, stale NPI, and specialist misclassification.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Emerging readiness: basic clinic attributes are extractable, but external corroboration conflicts suppress confident AI recommendation.</td>
+                <td class="py-3.5 px-4 font-semibold text-clinical-700">Very High</td>
+                <td class="py-3.5 px-4 text-slatex-700">High</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-800">Critical</span></td>
+                <td class="py-3.5 px-4 text-slatex-700 leading-relaxed">Resolve identity and registry conflicts first (NPI, WebMD, Willowview, DSO distinction), then reinforce with schema and external corroboration.</td>
+              </tr>
+
+              <tr data-priority="Medium" class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 font-semibold text-slatex-900">16. Competitive Ecosystem Context</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">DentistsRanked Gilbert peers show 378–910 Google reviews and 4.9–5.0 ratings; Signature Dental Partners DSO saturates multi-city AZ queries.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Local market baseline demands multi-hundred reviews plus recent velocity, broader access hours, and distinct brand identity.</td>
+                <td class="py-3.5 px-4 font-semibold text-slatex-600">Contextual</td>
+                <td class="py-3.5 px-4 text-slatex-700">High</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slatex-100 text-slatex-700">Reference</span></td>
+                <td class="py-3.5 px-4 text-slatex-700 leading-relaxed">Calibrate review velocity and independent doctor-owned differentiation against market norms without benchmarking against a single clinic.</td>
+              </tr>
+
+              </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: VERIFIED ENTITY FOOTPRINT -->
+    <section id="footprint" class="scroll-mt-24">
+      <div class="mb-6">
+        <span class="text-xs font-semibold uppercase tracking-wider text-clinical-600">Section 04</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-slatex-900 mt-1">Verified Entity Footprint</h2>
+        <p class="text-sm sm:text-base text-slatex-600 mt-1">Catalog of all verified external sources, federal registries, and directory listings surfaced for Signature Dental Care and Dr. Jonathan Richtsteig.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slatex-200 shadow-sm overflow-hidden">
+        <div class="overflow-x-auto table-scroll">
+          <table class="audit-table w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-slatex-100/80 border-b border-slatex-200 text-xs font-semibold uppercase tracking-wider text-slatex-700">
+                <th class="py-3.5 px-5 min-w-[235px]">Platform / Source Type</th>
+                <th class="py-3.5 px-5 min-w-[280px]">Verified URL / Identifier</th>
+                <th class="py-3.5 px-5 min-w-[430px]">Entity State &amp; Accuracy Assessment</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slatex-200/80 text-xs sm:text-sm align-top">
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">Official Website</td>
+                <td class="py-3.5 px-5 font-mono text-xs text-clinical-700">https://signaturedentalaz.com/</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Active; lists Signature Dental Care, 5340 S Power Rd Ste 104, dual 602 numbers, Dr. Richtsteig, 27 services; structured data is superficial and needs improvement.</td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">Online Booking Portal</td>
+                <td class="py-3.5 px-5 font-mono text-xs text-clinical-700">mychart.myoryx.com/...?realm=signaturedentalaz</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Active third-party scheduling endpoint linked from website navigation.</td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">CMS NPPES Organization Record (NPIdb)</td>
+                <td class="py-3.5 px-5 font-mono text-xs text-slatex-700">npidb.org/.../1275340721.aspx</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Legal Business Name <code class="text-xs bg-slatex-100 px-1 rounded">JONATHAN DAVID RICHTSTEIG DMD PLLC</code> (<code class="text-xs bg-slatex-100 px-1 rounded">261QD0000X</code>), 5340 S Power Rd Ste 104, updated 04/29/2025; lists phone <code class="text-xs bg-slatex-100 px-1 rounded">480-258-1731</code>.</td>
+              </tr>
+              <tr class="bg-rose-50/30 hover:bg-rose-50/60 transition">
+                <td class="py-3.5 px-5 font-semibold text-rose-900">CMS NPPES Individual Record (Gale)</td>
+                <td class="py-3.5 px-5 font-mono text-xs text-rose-800">gale.care/.../jonathan-richtsteig-dmd-1285897611</td>
+                <td class="py-3.5 px-5 text-slatex-700 leading-relaxed"><strong>Stale</strong> (NPPES pull Jun 8, 2026); NPI <code class="text-xs bg-white px-1 rounded border border-rose-200">#1285897611</code> still points to <code class="text-xs bg-white px-1 rounded border border-rose-200">18550 S Rittenhouse Rd, Queen Creek, AZ 85242</code> and <code class="text-xs bg-white px-1 rounded border border-rose-200">(480) 840-3005</code>.</td>
+              </tr>
+              <tr class="bg-sage-50/40 hover:bg-sage-50/70 transition">
+                <td class="py-3.5 px-5 font-semibold text-sage-900">Zocdoc (Practice &amp; Provider)</td>
+                <td class="py-3.5 px-5 font-mono text-xs text-sage-800">zocdoc.com/practice/signature-dental-care-136062 &amp; .../jonathan-richtsteig-dmd-612420</td>
+                <td class="py-3.5 px-5 text-slatex-700 leading-relaxed"><strong>Most accurate external profile;</strong> 4.99 stars (70 ratings), links Signature Dental Care "(formerly Willowview Dental)" at 5340 S Power Rd Ste 104.</td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">DentistsRanked</td>
+                <td class="py-3.5 px-5 font-mono text-xs text-slatex-700">dentistsranked.com/.../gilbert-az/signature-dental-care</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Updated Oct 21, 2026; captures 4.9 stars / 483 Google reviews, <code class="text-xs bg-slatex-100 px-1 rounded">(602) 842-6550</code>, hours, DR Score 59/100; misclassifies clinic as specialist-only.</td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">Tänder Surgical Network</td>
+                <td class="py-3.5 px-5 font-mono text-xs text-slatex-700">tandersmiles.com/locations/arizona/phoenix/tooth-extractions</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Lists Signature Dental Care, <code class="text-xs bg-slatex-100 px-1 rounded">(602) 842-6550</code>, <code class="text-xs bg-slatex-100 px-1 rounded">signaturedentalaz.com</code>, naming Dr. Forrest Pratt as coordinated surgeon.</td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">Local News (<em>Gilbert Independent</em>)</td>
+                <td class="py-3.5 px-5 font-mono text-xs text-slatex-700">yourvalley.net/gilbert-independent/stories/signature-dental-care,590578</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">June 23, 2025 acquisition notice; confirms Willowview purchase in April, but misspells "Jonanthan" and prints wrong phone <code class="text-xs bg-slatex-100 px-1 rounded">480-842-6550</code>.</td>
+              </tr>
+              <tr class="bg-rose-50/30 hover:bg-rose-50/60 transition">
+                <td class="py-3.5 px-5 font-semibold text-rose-900">WebMD Care</td>
+                <td class="py-3.5 px-5 font-mono text-xs text-rose-800">doctor.webmd.com/doctor/jonathan-richtsteig-...</td>
+                <td class="py-3.5 px-5 text-slatex-700 leading-relaxed"><strong>Severely stale/corrupted;</strong> lists Skyline Dental Group (San Tan Valley), 5.0 stars (2 ratings), and erroneous "MRI of the Prostate" and "Acid Reflux" tags.</td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">DentalPlans.com</td>
+                <td class="py-3.5 px-5 font-mono text-xs text-slatex-700">dentalplans.com/.../dr-jonathan-richtsteig-273133/</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Stale; binds Dr. Richtsteig to both "Willowview Dental Care" and "Skyline Dental Group", while other listings still tie Drs. Owtad and Miller to Power Rd.</td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">ChamberOfCommerce.com</td>
+                <td class="py-3.5 px-5 font-mono text-xs text-slatex-700">chamberofcommerce.com/.../2032341110-dr-jonathan-richtsteig</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Stale commercial directory; lists Dr. Richtsteig at <code class="text-xs bg-slatex-100 px-1 rounded">10664 E Point Twenty-Two Blvd, Mesa, AZ 85212</code> (<code class="text-xs bg-slatex-100 px-1 rounded">480-360-3073</code>).</td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">Cybo Business Directory</td>
+                <td class="py-3.5 px-5 font-mono text-xs text-slatex-700">biashara.cybo.com/US/sacaton/madaktari-wa-meno?p=16</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Stale/erroneous; marks Dr. Jonathan Richtsteig as "permanently closed" (<em>Imefungwa kabisa</em>) at <code class="text-xs bg-slatex-100 px-1 rounded">1714 W Hunt Hwy Ste 100</code>.</td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">Wheree / PromptLoop / Opencare / Princess</td>
+                <td class="py-3.5 px-5 font-mono text-xs text-slatex-700">willowview-dental-care.wheree.com; promptloop.com; opencare.com; princessdentalstaffing.com</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Legacy bleed: all retain "Willowview Dental Care" or "Dental Views-Willowview" at 5340 S Power Rd, with conflicting Tuesday hours, <code class="text-xs bg-slatex-100 px-1 rounded">(480) 681-1122</code>, and <code class="text-xs bg-slatex-100 px-1 rounded">dentalviewsgilbert.com</code>.</td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">Yandex Maps</td>
+                <td class="py-3.5 px-5 font-mono text-xs text-slatex-700">yandex.ru/maps/org/signature_dental_care/243346718909/reviews/</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Active directory mirror with Signature Dental Care, <code class="text-xs bg-slatex-100 px-1 rounded">+1 602 842 6550</code>, and <code class="text-xs bg-slatex-100 px-1 rounded">signaturedentalaz.com</code>.</td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">BuiltWith Technology Profiles</td>
+                <td class="py-3.5 px-5 font-mono text-xs text-slatex-700">trends.builtwith.com/.../JivoSite &amp; .../Aleso-AI</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Third-party tech-stack indices confirming <code class="text-xs bg-slatex-100 px-1 rounded">signaturedentalaz.com</code> integration with JivoSite chat and Aleso-AI.</td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">Industry Publications (Historical)</td>
+                <td class="py-3.5 px-5 font-mono text-xs text-slatex-700">groupdentistrynow.com; issuu.com/.../pds_life_fall_2021</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Pre-2025 mentions quoting Dr. Richtsteig as a Pacific Dental Services (PDS)-supported dentist.</td>
+              </tr>
+              </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: ENTITY SIGNAL PROFILE -->
+    <section id="signal-profile" class="scroll-mt-24">
+      <div class="mb-6">
+        <span class="text-xs font-semibold uppercase tracking-wider text-clinical-600">Section 05</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-slatex-900 mt-1">Entity Signal Profile</h2>
+        <p class="text-sm sm:text-base text-slatex-600 mt-1">Structural diagnosis of horizontal DSO collisions, vertical rebrand residue, clinician graph contradictions, and correlation vs. causation.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-6">
+        <!-- Horizontal & Vertical Dilution -->
+        <div class="bg-white rounded-2xl border border-slatex-200 p-6 shadow-sm space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-700 flex items-center justify-center shrink-0 font-display font-bold text-sm">01</div>
+            <div>
+              <h3 class="font-display font-bold text-slatex-900 text-lg">Multi-Vector Identity Dilution</h3>
+              <p class="text-xs text-slatex-500">Horizontal DSO Collision &amp; Vertical Rebrand Residue</p>
+            </div>
+          </div>
+          <p class="text-sm text-slatex-600 leading-relaxed">
+            <strong>Horizontal Brand Collision:</strong> The practice name closely resembles <strong>Signature Dental Partners</strong> (<code class="text-xs bg-slatex-100 px-1 rounded">signaturedentalpartners.com</code>), a Phoenix-headquartered DSO backed by Mitsui &amp; Co. and Tyree &amp; D'Angelo Partners supporting multi-city Arizona clinics—including a Gilbert presence at <code class="text-xs bg-slatex-100 px-1 rounded">3592 S Atherton Blvd Ste 112</code>. Because Signature Dental Partners generates institutional press, Overjet AI case studies, and regional recruitment listings, generative models parsing "Signature Dental Gilbert AZ" encounter acute ambiguity between an enterprise DSO facility on Atherton Blvd and Dr. Richtsteig's independent clinic on Power Rd.
+          </p>
+          <p class="text-sm text-slatex-600 leading-relaxed">
+            <strong>Vertical Rebrand Residue:</strong> Incomplete rebrand separation from Willowview Dental Care (previously associated with Dental Views) following the April 2025 acquisition compounds the collision. While Zocdoc bridges the ownership transition ("Signature Dental Care (formerly Willowview Dental)"), PromptLoop pairs the address and <code class="text-xs bg-slatex-100 px-1 rounded">(602) 842-6550</code> with <code class="text-xs bg-slatex-100 px-1 rounded">dentalviewsgilbert.com</code>, Opencare displays 20 reviews under "Dental Views-Willowview," Wheree hosts an unclaimed Willowview listing showing Tuesday hours despite Tuesday closures, and DentalPlans associates former Willowview practitioners (Dr. Parsa Owtad and Dr. Abraham Miller) with the suite.
+          </p>
+        </div>
+
+        <!-- Provider Level & Correlation vs Causation -->
+        <div class="bg-white rounded-2xl border border-slatex-200 p-6 shadow-sm space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-clinical-50 text-clinical-700 flex items-center justify-center shrink-0 font-display font-bold text-sm">02</div>
+            <div>
+              <h3 class="font-display font-bold text-slatex-900 text-lg">Provider Contradictions &amp; Causation Guardrails</h3>
+              <p class="text-xs text-slatex-500">Clinician Graph &amp; Historical Review Interpretation</p>
+            </div>
+          </div>
+          <p class="text-sm text-slatex-600 leading-relaxed">
+            <strong>Provider &amp; Specialty Contradictions:</strong> On Zocdoc and <code class="text-xs bg-slatex-100 px-1 rounded">signaturedentalaz.com</code>, Dr. Richtsteig's clinical credibility is clear: DMD (Nova Southeastern University), BS (Southern Utah University), ~20 years' experience, ADA/AZDA/AGD memberships, CEREC CAD/CAM training, and a 4.99-star Zocdoc rating praising gentle care, &lt;30-minute wait times (99% of patients), and staff members Kisha and Shellie. Yet PLLC NPI (<code class="text-xs bg-slatex-100 px-1 rounded">#1275340721</code>) lists phone <code class="text-xs bg-slatex-100 px-1 rounded">480-258-1731</code>, individual NPI (<code class="text-xs bg-slatex-100 px-1 rounded">#1285897611</code>) feeds Gale with Queen Creek, WebMD displays San Tan Valley plus "MRI of the Prostate" and "Acid Reflux" tags, Cybo marks the practice "permanently closed," <code class="text-xs bg-slatex-100 px-1 rounded">tandersmiles.com</code> names undisclosed visiting oral surgeon Dr. Forrest Pratt, and DentistsRanked ranks the clinic strictly as a specialist (#4 Periodontist / #10 Oral Surgeon).
+          </p>
+          <p class="text-sm text-slatex-600 leading-relaxed">
+            <strong>Correlation vs. Causation:</strong> A 4.9-star Google rating across 483 reviews provides a formidable trust baseline, and Zocdoc reviews connect Dr. Richtsteig to anxious-patient care and Gilbert residency. However, DentistsRanked's 10/100 review recency score suggests much of the Google volume accumulated prior to or around the 2025 ownership transition. High aggregate stars alone do not ensure AI recommendation if post-rebrand review velocity stalls and external corroboration remains scarce.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: CONTENT & CONVERSATIONAL INTENT MAP -->
+    <section id="intent-map" class="scroll-mt-24">
+      <div class="mb-6">
+        <span class="text-xs font-semibold uppercase tracking-wider text-clinical-600">Section 06</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-slatex-900 mt-1">Content &amp; Conversational Intent Map</h2>
+        <p class="text-sm sm:text-base text-slatex-600 mt-1">Assessment of 27 services, 12 PPO plans, flagship FAQ depth, vendor template constraints, and conversational query readiness.</p>
+      </div>
+
+      <!-- Summary Narrative Box -->
+      <div class="bg-white rounded-2xl border border-slatex-200 p-5 sm:p-6 shadow-sm mb-6 grid md:grid-cols-2 gap-6">
+        <div>
+          <h3 class="text-sm font-bold uppercase tracking-wider text-sage-700 mb-2">Existing Content Strengths</h3>
+          <p class="text-sm text-slatex-600 leading-relaxed">
+            Covers 27 preventative, restorative, and cosmetic services alongside localized East Valley landing pages (<code class="text-xs bg-slatex-100 px-1 rounded">/dentist-in-gilbert/</code>, <code class="text-xs bg-slatex-100 px-1 rounded">/dentist-near-me/</code>), patient articles (<code class="text-xs bg-slatex-100 px-1 rounded">/articles/</code>), dental videos (<code class="text-xs bg-slatex-100 px-1 rounded">/videos/</code>), and a Spanish-language portal. Names 12 in-network PPO insurance plans, discloses Cherry treatment financing, details ADA-accessible parking, and supplies explicit highway driving directions from Mesa, Queen Creek, and San Tan Valley. Flagship <code class="text-xs bg-slatex-100 px-1 rounded">/services/root-canals/</code> covers 7 warning symptoms, pain/sedation comfort, 1–3 visit timelines, &gt;95% success rate, untreated infection and pre-crown fracture risks, extraction alternatives, and 9 structured FAQs.
+          </p>
+        </div>
+        <div>
+          <h3 class="text-sm font-bold uppercase tracking-wider text-amber-800 mb-2">Agency Boilerplate &amp; Commercial Gaps</h3>
+          <p class="text-sm text-slatex-600 leading-relaxed">
+            Managed by Professional Internet Marketing Management LLC / DoctorsInternet, subpage <code class="text-xs bg-slatex-100 px-1 rounded">&lt;title&gt;</code> tags append rotating, unrelated keywords (<code class="text-xs bg-slatex-100 px-1 rounded">Our Office | Bonding, Night Guards and Implant Dentistry Services in Gilbert</code>), video pages rely on generic ADA-style encyclopedia copy rather than Dr. Richtsteig's chairside perspective, and educational articles lack clinician authorship or medical-review attribution. High-intent conversational queries around treatment costs, head-to-head comparisons, and candidacy criteria remain largely unaddressed on audited pages.
+          </p>
+        </div>
+      </div>
+
+      <!-- Conversational Query Table -->
+      <div class="bg-white rounded-2xl border border-slatex-200 shadow-sm overflow-hidden">
+        <div class="overflow-x-auto table-scroll">
+          <table class="audit-table w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-slatex-100/80 border-b border-slatex-200 text-xs font-semibold uppercase tracking-wider text-slatex-700">
+                <th class="py-3.5 px-5 min-w-[250px]">Conversational Query Archetype</th>
+                <th class="py-3.5 px-5 min-w-[240px]">Current Website Coverage Status</th>
+                <th class="py-3.5 px-5 min-w-[245px]">Extractability &amp; Retrieval Gap</th>
+                <th class="py-3.5 px-5 min-w-[260px]">Content Optimization Opportunity</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slatex-200/80 text-xs sm:text-sm align-top">
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">Who is a top dentist for [dental anxiety / root canals / implants] in Gilbert?</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Partial. Comfort focus and ~20 yrs experience appear on Home, Our Office, and Bio.</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Rich patient proof lives on Zocdoc, not structured on-site; coordinated surgeon Dr. Pratt is absent.</td>
+                <td class="py-3.5 px-5 text-slatex-700 leading-relaxed">Build anxiety, emergency, and implant landing blocks uniting Zocdoc/Google themes with named clinicians.</td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">What is the difference between [Treatment A] and [Treatment B]?</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Weak. Separate pages exist (e.g., CEREC vs. Crowns, Bonding vs. Veneers, All-on-X vs. Dentures), without direct comparisons.</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">LLMs cannot easily extract side-by-side trade-offs across disconnected service URLs.</td>
+                <td class="py-3.5 px-5 text-slatex-700 leading-relaxed">Publish structured comparison matrices: Root Canal vs. Extraction + Implant; CEREC Same-Day vs. Lab Crowns; Bonding vs. Veneers; All-on-X vs. Dentures.</td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">What are the average costs associated with [treatment]?</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Absent. Root Canals extraction confirms zero pricing; only the $99 New Patient Special has a stated fee.</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Fails high-intent commercial prompts, forcing AI engines to cite generic regional averages from aggregators.</td>
+                <td class="py-3.5 px-5 text-slatex-700 leading-relaxed">Add Gilbert cost-factor sections (typical ranges, PPO coverage mechanics, and Cherry financing examples) per major service.</td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">What should patients expect regarding comfort and safety?</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Strong on Root Canals and Our Office (local anesthesia, sedation options, strict sterilization standards).</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Good narrative reassurance, though specific sedation modalities (nitrous, oral conscious, IV) lack breakdown in audited pages.</td>
+                <td class="py-3.5 px-5 text-slatex-700 leading-relaxed">Add a "Comfort &amp; Sedation Options" comparison table detailing candidacy, awareness level, and recovery time.</td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">Who is an ideal candidate and what factors determine if [treatment] is worth it?</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Partial. Root Canals lists 7 symptom triggers; Bonding notes child/adult suitability.</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Contraindications and longevity trade-offs (e.g., bone volume for implants, bruxism for veneers/bonding) are underspecified.</td>
+                <td class="py-3.5 px-5 text-slatex-700 leading-relaxed">Add "Ideal Candidate vs. When Alternatives Fit Better" checklists across Implants, All-on-X, SureSmile, Veneers, and CEREC pages.</td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">What risks, alternatives, and pre-visit questions exist?</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Strong on Root Canals (untreated risks, fracture risk before crowning, extraction alternative, 9 FAQs).</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Unverified across the remaining 26 service pages; lacks pre-consultation question checklists.</td>
+                <td class="py-3.5 px-5 text-slatex-700 leading-relaxed">Standardize the Root Canals FAQ/risk/alternative depth across Implants, All-on-X, Periodontal Treatment, and Sedation pages.</td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-5 font-semibold text-slatex-900">What options exist near [Gilbert / Mesa / Queen Creek / San Tan Valley]?</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Strong on <code class="text-xs bg-slatex-100 px-1 rounded">/dentist-in-gilbert/</code> with explicit US-60, Power Rd, Ellsworth Rd, and Pecos Rd routes.</td>
+                <td class="py-3.5 px-5 text-slatex-600 leading-relaxed">Footers rely on legacy keyword stuffing (<code class="text-xs bg-slatex-100 px-1 rounded">Dental Services 85295</code>) instead of natural neighborhood landmarks.</td>
+                <td class="py-3.5 px-5 text-slatex-700 leading-relaxed">Replace keyword-stuffed footers with clean East Valley community semantics referencing Power Ranch, San Tan Village, and nearby corridors.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: TECHNICAL & SCHEMA ANALYSIS -->
+    <section id="technical" class="scroll-mt-24">
+      <div class="mb-6">
+        <span class="text-xs font-semibold uppercase tracking-wider text-clinical-600">Section 07</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-slatex-900 mt-1">Technical &amp; Schema Analysis</h2>
+        <p class="text-sm sm:text-base text-slatex-600 mt-1">Triangulated breakdown of validated infrastructure, structured data depth, template hygiene opportunities, and ongoing technical monitoring items.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-6">
+        <!-- Column 1: Validated Assets -->
+        <div class="bg-white rounded-2xl border border-sage-200 p-6 shadow-sm flex flex-col">
+          <div class="flex items-center gap-2.5 mb-4">
+            <span class="w-2.5 h-2.5 rounded-full bg-sage-600"></span>
+            <h3 class="font-display font-bold text-slatex-900 text-lg">Validated Technical Assets</h3>
+          </div>
+          <ul class="space-y-3 text-sm text-slatex-600 leading-relaxed">
+            <li class="flex items-start gap-2.5">
+              <span class="text-sage-600 font-bold mt-0.5">&#10003;</span>
+              <span><strong>HTTPS &amp; Clean URL Architecture:</strong> Runs over HTTPS with clean folder routing separating <code class="text-xs bg-slatex-100 px-1 rounded">/staff/</code>, <code class="text-xs bg-slatex-100 px-1 rounded">/services/</code>, <code class="text-xs bg-slatex-100 px-1 rounded">/articles/</code>, <code class="text-xs bg-slatex-100 px-1 rounded">/videos/</code>, and service-area routes (<code class="text-xs bg-slatex-100 px-1 rounded">/dentist-in-gilbert/</code>, <code class="text-xs bg-slatex-100 px-1 rounded">/dentist-near-me/</code>).</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-sage-600 font-bold mt-0.5">&#10003;</span>
+              <span><strong>Accessibility Governance:</strong> Active WCAG 2.1 Level AA Accessibility Statement (updated Nov 4, 2026) attributing technical maintenance to Professional Internet Marketing Management LLC.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-sage-600 font-bold mt-0.5">&#10003;</span>
+              <span><strong>Conversion &amp; Multilingual Endpoints:</strong> Live patient scheduling via MyOryx (<code class="text-xs bg-slatex-100 px-1 rounded">mychart.myoryx.com</code>), JivoSite live chat (per BuiltWith), and a Spanish-language route.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 2: Optimization Opportunities -->
+        <div class="bg-white rounded-2xl border border-amber-200 p-6 shadow-sm flex flex-col">
+          <div class="flex items-center gap-2.5 mb-4">
+            <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
+            <h3 class="font-display font-bold text-slatex-900 text-lg">Optimization Opportunities</h3>
+          </div>
+          <ul class="space-y-3 text-sm text-slatex-600 leading-relaxed">
+            <li class="flex items-start gap-2.5">
+              <span class="text-amber-600 font-bold mt-0.5">!</span>
+              <span><strong>Superficial Structured Data:</strong> Schema markup is generally shallow and lacks key entity information; it needs improvement to support confident machine extraction.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-amber-600 font-bold mt-0.5">!</span>
+              <span><strong>Pipe-Stuffed Metadata &amp; Footer Spam:</strong> Subpage <code class="text-xs bg-slatex-100 px-1 rounded">&lt;title&gt;</code> tags append unrelated keywords and footers repeat <code class="text-xs bg-slatex-100 px-1 rounded">Dental Services 85295</code> anchor blocks.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-amber-600 font-bold mt-0.5">!</span>
+              <span><strong>Disconnected Linking &amp; Spanish Slug:</strong> Root Canals omits links to Dr. Richtsteig's bio, Crowns/CEREC, or Sedation; Spanish switcher resolves to feminine <code class="text-xs bg-slatex-100 px-1 rounded">/odontologa-general-y-de-emergencia/</code>.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Data Requiring Verification -->
+        <div class="bg-white rounded-2xl border border-slatex-200 p-6 shadow-sm flex flex-col">
+          <div class="flex items-center gap-2.5 mb-4">
+            <span class="w-2.5 h-2.5 rounded-full bg-slatex-500"></span>
+            <h3 class="font-display font-bold text-slatex-900 text-lg">Ongoing Technical Monitoring</h3>
+          </div>
+          <ul class="space-y-3 text-sm text-slatex-600 leading-relaxed">
+            <li class="flex items-start gap-2.5">
+              <span class="text-slatex-500 font-bold mt-0.5">&#8635;</span>
+              <span><strong>AI Crawler Rules (<code class="text-xs bg-slatex-100 px-1 rounded">robots.txt</code>):</strong> Allow/disallow directives for <code class="text-xs bg-slatex-100 px-1 rounded">OAI-SearchBot</code>, <code class="text-xs bg-slatex-100 px-1 rounded">GPTBot</code>, <code class="text-xs bg-slatex-100 px-1 rounded">PerplexityBot</code>, and <code class="text-xs bg-slatex-100 px-1 rounded">Google-Extended</code>.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-slatex-500 font-bold mt-0.5">&#8635;</span>
+              <span><strong>Sitemaps, Canonicals &amp; 301s:</strong> XML sitemap <code class="text-xs bg-slatex-100 px-1 rounded">lastmod</code> freshness, self-referencing canonicals across local pages, and 301 redirects from retired Willowview URLs.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-slatex-500 font-bold mt-0.5">&#8635;</span>
+              <span><strong>Performance &amp; Raw Service HTML:</strong> Core Web Vitals (LCP, INP, CLS), mobile viewport rendering, JS delays from JivoSite/MyOryx, and raw HTML schema check on service pages.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: STRATEGIC ACTION PLAN -->
+    <section id="action-plan" class="scroll-mt-24 space-y-8">
+      <div>
+        <span class="text-xs font-semibold uppercase tracking-wider text-clinical-600">Section 08</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-slatex-900 mt-1">Strategic Action Plan</h2>
+        <p class="text-sm sm:text-base text-slatex-600 mt-1">Four-phase implementation roadmap sequenced from foundational entity disambiguation to long-term local ecosystem authority.</p>
+      </div>
+
+      <!-- PHASE 1 -->
+      <div class="bg-white rounded-2xl border border-slatex-200 shadow-sm overflow-hidden">
+        <div class="bg-clinical-700 text-white px-5 py-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="text-xs uppercase tracking-wider text-clinical-200 font-semibold">Phase 01</span>
+            <h3 class="font-display font-bold text-lg">Core Foundation Alignment</h3>
+          </div>
+          <span class="text-xs bg-white/15 px-3 py-1 rounded-full">Maximizing key entity signals, technical stability &amp; existing assets</span>
+        </div>
+        <div class="overflow-x-auto table-scroll">
+          <table class="audit-table w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-slatex-100/80 border-b border-slatex-200 text-xs font-semibold uppercase tracking-wider text-slatex-700">
+                <th class="py-3 px-4 min-w-[260px]">Action &amp; Proposed Implementation</th>
+                <th class="py-3 px-4 min-w-[220px]">Strategic Purpose</th>
+                <th class="py-3 px-4 min-w-[220px]">Expected GEO Contribution</th>
+                <th class="py-3 px-4 min-w-[120px]">Complexity</th>
+                <th class="py-3 px-4 min-w-[110px]">Priority</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slatex-200/80 text-xs sm:text-sm align-top">
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 text-slatex-800 leading-relaxed"><strong>Update Federal CMS NPPES Individual NPI (<code class="text-xs bg-slatex-100 px-1 rounded">#1285897611</code>)</strong> to <code class="text-xs bg-slatex-100 px-1 rounded">5340 S Power Rd Ste 104, Gilbert, AZ 85295</code> and <code class="text-xs bg-slatex-100 px-1 rounded">(602) 842-6550</code>; reconcile PLLC NPI <code class="text-xs bg-slatex-100 px-1 rounded">#1275340721</code> phone (<code class="text-xs bg-slatex-100 px-1 rounded">480-258-1731</code>).</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Correct the upstream federal registry feeding WebMD, Gale, insurer directories, and AI health graphs.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Eliminates Queen Creek/San Tan Valley location conflicts at the source-of-truth level.</td>
+                <td class="py-3.5 px-4 text-slatex-700">Low</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-800">Critical</span></td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 text-slatex-800 leading-relaxed"><strong>Maintain &amp; Refine Google Business Profile (GBP):</strong> Keep categories, services, and Mon/Wed–Fri hours accurate, add fresh office photos and Q&amp;A, publish regular GBP Posts, and keep <code class="text-xs bg-slatex-100 px-1 rounded">(602) 842-6550</code> as the listed phone.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Preserve the strong local entity signal anchored by the 4.9-star / 483-review profile.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Keeps local map-pack categorization and conversational "near me" retrieval accurate.</td>
+                <td class="py-3.5 px-4 text-slatex-700">Low</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-clinical-100 text-clinical-800">Medium</span></td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 text-slatex-800 leading-relaxed"><strong>Standardize Canonical NAP &amp; Isolate Call Tracking:</strong> Establish <code class="text-xs bg-slatex-100 px-1 rounded">(602) 842-6550</code> as the sole static HTML/schema phone; restrict tracking number <code class="text-xs bg-slatex-100 px-1 rounded">(602) 357-4738</code> to client-side dynamic swap for paid campaigns if needed.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Remove dual-number ambiguity across search crawlers and citation scrapers.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Consolidates NAP entity confidence across the web.</td>
+                <td class="py-3.5 px-4 text-slatex-700">Low-Medium</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800">High</span></td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 text-slatex-800 leading-relaxed"><strong>Strengthen &amp; Interconnect JSON-LD Schema Graph:</strong> Ensure <code class="text-xs bg-slatex-100 px-1 rounded">Dentist</code> + <code class="text-xs bg-slatex-100 px-1 rounded">MedicalBusiness</code> on <code class="text-xs bg-slatex-100 px-1 rounded">/</code> (<code class="text-xs bg-slatex-100 px-1 rounded">legalName</code>, <code class="text-xs bg-slatex-100 px-1 rounded">alternateName: "Formerly Willowview Dental Care"</code>, <code class="text-xs bg-slatex-100 px-1 rounded">PostalAddress</code>, <code class="text-xs bg-slatex-100 px-1 rounded">GeoCoordinates</code>, <code class="text-xs bg-slatex-100 px-1 rounded">OpeningHoursSpecification</code>, <code class="text-xs bg-slatex-100 px-1 rounded">sameAs</code>), <code class="text-xs bg-slatex-100 px-1 rounded">Person</code> on <code class="text-xs bg-slatex-100 px-1 rounded">/staff/jonathan-richtsteig-dmd/</code>, and <code class="text-xs bg-slatex-100 px-1 rounded">Service</code> + <code class="text-xs bg-slatex-100 px-1 rounded">FAQPage</code> + <code class="text-xs bg-slatex-100 px-1 rounded">BreadcrumbList</code> on service pages.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Provide unambiguous machine-readable entity and relationship edges.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">High disambiguation uplift against Signature Dental Partners; improves extraction of credentials, hours, and services.</td>
+                <td class="py-3.5 px-4 text-slatex-700">Medium</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-800">Critical</span></td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 text-slatex-800 leading-relaxed"><strong>Technical Maintenance &amp; Template Cleanup:</strong> Keep <code class="text-xs bg-slatex-100 px-1 rounded">robots.txt</code>, XML sitemaps, canonicals, and CWV under periodic review; strip footer keyword strings, fix pipe-stuffed <code class="text-xs bg-slatex-100 px-1 rounded">&lt;title&gt;</code> tags, and 301-redirect <code class="text-xs bg-slatex-100 px-1 rounded">/odontologa-.../</code> to <code class="text-xs bg-slatex-100 px-1 rounded">/odontologo-general-y-de-emergencia/</code>.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Preserve the healthy technical foundation and remove outdated agency template noise.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Keeps discovery clean and aligns multilingual and page-level topical signals.</td>
+                <td class="py-3.5 px-4 text-slatex-700">Medium</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-clinical-100 text-clinical-800">Medium</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- PHASE 2 -->
+      <div class="bg-white rounded-2xl border border-slatex-200 shadow-sm overflow-hidden">
+        <div class="bg-clinical-600 text-white px-5 py-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="text-xs uppercase tracking-wider text-clinical-100 font-semibold">Phase 02</span>
+            <h3 class="font-display font-bold text-lg">Entity Authority &amp; Corroboration</h3>
+          </div>
+          <span class="text-xs bg-white/15 px-3 py-1 rounded-full">Expanding external validation, authoritative profiles &amp; brand trust</span>
+        </div>
+        <div class="overflow-x-auto table-scroll">
+          <table class="audit-table w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-slatex-100/80 border-b border-slatex-200 text-xs font-semibold uppercase tracking-wider text-slatex-700">
+                <th class="py-3 px-4 min-w-[260px]">Action &amp; Proposed Implementation</th>
+                <th class="py-3 px-4 min-w-[220px]">Strategic Purpose</th>
+                <th class="py-3 px-4 min-w-[220px]">Expected GEO Contribution</th>
+                <th class="py-3 px-4 min-w-[120px]">Complexity</th>
+                <th class="py-3 px-4 min-w-[110px]">Priority</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slatex-200/80 text-xs sm:text-sm align-top">
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 text-slatex-800 leading-relaxed"><strong>Scrub &amp; Reclaim Legacy Aggregator Profiles:</strong> Update WebMD (remove Skyline Dental and erroneous prostate MRI/Acid Reflux tags), DentalPlans (unlink Drs. Owtad/Miller &amp; Skyline), Cybo (clear closed flag), Wheree, Opencare, PromptLoop, ChamberOfCommerce.com, and request <em>Gilbert Independent</em> fix "Jonanthan" and <code class="text-xs bg-slatex-100 px-1 rounded">480-842-6550</code>.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Purge contradictory clinic identities and hazardous medical procedure errors from external corroboration nodes.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Substantially raises AI confidence and prevents hallucinated locations, closures, or specialties.</td>
+                <td class="py-3.5 px-4 text-slatex-700">Medium</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-800">Critical</span></td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 text-slatex-800 leading-relaxed"><strong>Launch &amp; Link Official Social &amp; Video Channels:</strong> Establish consistent clinic accounts on Facebook, Instagram, LinkedIn (clinic + Dr. Richtsteig), and YouTube; link them in site footer and schema <code class="text-xs bg-slatex-100 px-1 rounded">sameAs</code>.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Close the unverified social entity gap and create multimodal brand corroboration.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Adds authoritative <code class="text-xs bg-slatex-100 px-1 rounded">sameAs</code> graph edges and fresh brand activity signals.</td>
+                <td class="py-3.5 px-4 text-slatex-700">Low-Medium</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800">High</span></td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 text-slatex-800 leading-relaxed"><strong>Claim Apple Maps, Bing Places, Yelp, Healthgrades &amp; ADA/AZDA Directories:</strong> Synchronize NAP, hours, insurance, and URL across non-Google discovery ecosystems.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Expand multi-engine citation coverage for ChatGPT (Bing-backed) and Siri/Apple Intelligence.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Ensures consistent clinic resolution across all major generative assistants.</td>
+                <td class="py-3.5 px-4 text-slatex-700">Medium</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800">High</span></td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 text-slatex-800 leading-relaxed"><strong>Disclose Coordinated Surgeon &amp; Expand Bio E-E-A-T:</strong> Add AZ dental license #, individual NPI, Southern Utah BS, and CE details to Dr. Richtsteig's bio; add a coordinated surgical team note referencing visiting oral surgeon Dr. Forrest Pratt (Tänder).</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Reconcile external Tänder surgical listings with on-site disclosures while maximizing clinical YMYL transparency.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Resolves practitioner mismatch and corroborates surgical extraction/orthognathic capabilities.</td>
+                <td class="py-3.5 px-4 text-slatex-700">Low</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800">High</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- PHASE 3 -->
+      <div class="bg-white rounded-2xl border border-slatex-200 shadow-sm overflow-hidden">
+        <div class="bg-sage-700 text-white px-5 py-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="text-xs uppercase tracking-wider text-sage-100 font-semibold">Phase 03</span>
+            <h3 class="font-display font-bold text-lg">Content &amp; AI Retrieval Optimization</h3>
+          </div>
+          <span class="text-xs bg-white/15 px-3 py-1 rounded-full">Enhancing conversational content depth, question responses &amp; information architecture</span>
+        </div>
+        <div class="overflow-x-auto table-scroll">
+          <table class="audit-table w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-slatex-100/80 border-b border-slatex-200 text-xs font-semibold uppercase tracking-wider text-slatex-700">
+                <th class="py-3 px-4 min-w-[260px]">Action &amp; Proposed Implementation</th>
+                <th class="py-3 px-4 min-w-[220px]">Strategic Purpose</th>
+                <th class="py-3 px-4 min-w-[220px]">Expected GEO Contribution</th>
+                <th class="py-3 px-4 min-w-[120px]">Complexity</th>
+                <th class="py-3 px-4 min-w-[110px]">Priority</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slatex-200/80 text-xs sm:text-sm align-top">
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 text-slatex-800 leading-relaxed"><strong>Publish Decision-Stage Cost &amp; Comparison Content:</strong> Add Gilbert cost-factor blocks (typical fee ranges, PPO mechanics, Cherry terms) and structured comparisons (CEREC vs. Lab Crowns, Root Canal vs. Implant, Bonding vs. Veneers, All-on-X vs. Dentures).</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Capture high-intent commercial and comparative queries currently unanswered on-site.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Increases likelihood of direct AI citation for "cost," "worth it," and "difference between" prompts.</td>
+                <td class="py-3.5 px-4 text-slatex-700">Medium</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800">High</span></td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 text-slatex-800 leading-relaxed"><strong>Implement Hub-and-Spoke Clinical Linking &amp; Medical Bylines:</strong> Add "Medically Reviewed by Dr. Jonathan Richtsteig, DMD" to all <code class="text-xs bg-slatex-100 px-1 rounded">/articles/</code> and <code class="text-xs bg-slatex-100 px-1 rounded">/videos/</code>; link each service page to complementary treatments (e.g., Root Canals &rarr; CEREC Crowns &amp; Sedation) and Dr. Richtsteig's bio.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Bind educational, procedural, and clinician entities into cohesive topical clusters.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Strengthens healthcare E-E-A-T signals and clarifies clinical expertise per procedure.</td>
+                <td class="py-3.5 px-4 text-slatex-700">Low-Medium</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-clinical-100 text-clinical-800">Medium-High</span></td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 text-slatex-800 leading-relaxed"><strong>Replace Generic Video Copy with Authentic Clinical Proof:</strong> Upgrade <code class="text-xs bg-slatex-100 px-1 rounded">/videos/</code> descriptions and <code class="text-xs bg-slatex-100 px-1 rounded">/smile-gallery/</code> with Dr. Richtsteig's clinical commentary, anxiety protocols, and localized case summaries.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Differentiate the domain from identical DoctorsInternet client templates.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Supplies unique information gain that generative models favor over syndicated boilerplate.</td>
+                <td class="py-3.5 px-4 text-slatex-700">Medium</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-clinical-100 text-clinical-800">Medium</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- PHASE 4 -->
+      <div class="bg-white rounded-2xl border border-slatex-200 shadow-sm overflow-hidden">
+        <div class="bg-slatex-800 text-white px-5 py-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="text-xs uppercase tracking-wider text-slatex-300 font-semibold">Phase 04</span>
+            <h3 class="font-display font-bold text-lg">Local Prominence &amp; Ecosystem Building</h3>
+          </div>
+          <span class="text-xs bg-white/15 px-3 py-1 rounded-full">Strengthening community integration, PR &amp; local digital presence</span>
+        </div>
+        <div class="overflow-x-auto table-scroll">
+          <table class="audit-table w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-slatex-100/80 border-b border-slatex-200 text-xs font-semibold uppercase tracking-wider text-slatex-700">
+                <th class="py-3 px-4 min-w-[260px]">Action &amp; Proposed Implementation</th>
+                <th class="py-3 px-4 min-w-[220px]">Strategic Purpose</th>
+                <th class="py-3 px-4 min-w-[220px]">Expected GEO Contribution</th>
+                <th class="py-3 px-4 min-w-[120px]">Complexity</th>
+                <th class="py-3 px-4 min-w-[110px]">Priority</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slatex-200/80 text-xs sm:text-sm align-top">
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 text-slatex-800 leading-relaxed"><strong>Activate Post-Rebrand Review Velocity Campaign:</strong> Deploy automated post-visit review invitations encouraging authentic mentions of "Signature Dental Care," "Dr. Richtsteig," specific treatments, and Gilbert.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Reverse the 10/100 review recency proxy and build post-2025 brand consensus rather than relying on Willowview history.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Sustains fresh entity co-occurrence (<code class="text-xs bg-slatex-100 px-1 rounded">Clinic</code> + <code class="text-xs bg-slatex-100 px-1 rounded">Provider</code> + <code class="text-xs bg-slatex-100 px-1 rounded">Service</code> + <code class="text-xs bg-slatex-100 px-1 rounded">Location</code>) in AI ranking models.</td>
+                <td class="py-3.5 px-4 text-slatex-700">Low</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800">High</span></td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 text-slatex-800 leading-relaxed"><strong>Establish Verifiable Local Civic &amp; Community Links:</strong> Join the Gilbert Chamber of Commerce, sponsor East Valley school/youth programs or charity care days, and document partnerships on external partner sites and <code class="text-xs bg-slatex-100 px-1 rounded">/our-community/</code>.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Earn genuine local editorial backlinks and civic corroboration.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Strengthens local prominence and visibly differentiates an independent clinic from corporate DSOs.</td>
+                <td class="py-3.5 px-4 text-slatex-700">Medium-High</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-clinical-100 text-clinical-800">Medium</span></td>
+              </tr>
+              <tr class="hover:bg-slatex-50/80 transition">
+                <td class="py-3.5 px-4 text-slatex-800 leading-relaxed"><strong>Execute Local East Valley PR &amp; Podcast Outreach:</strong> Pitch Dr. Richtsteig to <em>Gilbert Independent</em>, <em>East Valley Tribune</em>, and dental podcasts on overcoming dental anxiety or same-day CAD/CAM restorations.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Generate clean, accurately spelled third-party editorial mentions and backlinks.</td>
+                <td class="py-3.5 px-4 text-slatex-600 leading-relaxed">Builds authoritative brand disambiguation against Signature Dental Partners.</td>
+                <td class="py-3.5 px-4 text-slatex-700">High</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-clinical-100 text-clinical-800">Medium</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: SYNTHESIS & RECOMMENDATION READINESS -->
+    <section id="synthesis" class="scroll-mt-24">
+      <div class="mb-6">
+        <span class="text-xs font-semibold uppercase tracking-wider text-clinical-600">Section 09</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-slatex-900 mt-1">Synthesis &amp; Recommendation Readiness</h2>
+        <p class="text-sm sm:text-base text-slatex-600 mt-1">Executive conclusion ranking primary GEO impact drivers, assets to preserve, rapid wins, and secondary noise to deprioritize.</p>
+      </div>
+
+      <!-- Overall Synthesis Banner -->
+      <div class="bg-gradient-to-br from-clinical-800 to-clinical-900 text-white rounded-2xl p-6 sm:p-8 shadow-md mb-8">
+        <p class="text-sm sm:text-base text-clinical-50 leading-relaxed">
+          Based on publicly available evidence, Signature Dental Care's digital footprint is supported by strong patient-experience validation—most notably a <strong>4.9-star Google rating across 483 reviews</strong> (as of October 21, 2026) and a <strong>4.99-star Zocdoc average across 70 verified ratings</strong> praising Dr. Richtsteig's gentle, unhurried communication—alongside well-organized service coverage (27 listed treatments), explicit 12-carrier PPO transparency, East Valley driving routes, and thorough procedural FAQs on core pages such as Root Canals.
+        </p>
+        <p class="mt-3 text-sm sm:text-base text-clinical-100 leading-relaxed">
+          Conversely, its recommendation likelihood in AI-generated answers is currently held back by severe entity fragmentation: near-identical naming with the multi-location Arizona DSO <strong>Signature Dental Partners</strong>, lingering <strong>Willowview Dental Care</strong> directory residue, outdated individual NPI and corrupted WebMD provider records, superficial structured data that lacks key information, missing decision-stage pricing and comparison content, and scarce third-party PR or social corroboration. Closing these gaps requires prioritizing unambiguous entity resolution and registry hygiene first, followed by fresh post-rebrand review velocity and clinician-attributed decision content.
+        </p>
+      </div>
+
+      <!-- Prioritized Impact Ranking -->
+      <div class="bg-white rounded-2xl border border-slatex-200 p-6 shadow-sm mb-6">
+        <h3 class="font-display font-bold text-slatex-900 text-lg mb-4">Prioritized Impact Ranking</h3>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 rounded-xl bg-rose-50/60 border border-rose-200/80">
+            <span class="text-xs font-bold uppercase text-rose-800">Rank 01 • Highest Impact</span>
+            <h4 class="font-semibold text-slatex-900 mt-1 text-sm">Entity &amp; Registry Disambiguation</h4>
+            <p class="mt-1.5 text-xs text-slatex-600 leading-relaxed">Update individual CMS NPPES (<code class="bg-white px-1 rounded">#1285897611</code>), scrub WebMD/Cybo/Willowview directories, unify static phone to <code class="bg-white px-1 rounded">(602) 842-6550</code>, and strengthen interconnected JSON-LD with <code class="bg-white px-1 rounded">sameAs</code> and independent-practice positioning.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-amber-50/60 border border-amber-200/80">
+            <span class="text-xs font-bold uppercase text-amber-800">Rank 02 • High Impact</span>
+            <h4 class="font-semibold text-slatex-900 mt-1 text-sm">Review Velocity &amp; GBP Upkeep</h4>
+            <p class="mt-1.5 text-xs text-slatex-600 leading-relaxed">Keep the strong Google Business Profile current (services, hours, Posts) and reverse the 10/100 review recency score with fresh "Signature Dental Care" reviews.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-clinical-50/70 border border-clinical-200/80">
+            <span class="text-xs font-bold uppercase text-clinical-800">Rank 03 • High Impact</span>
+            <h4 class="font-semibold text-slatex-900 mt-1 text-sm">Decision-Stage &amp; Clinician Content</h4>
+            <p class="mt-1.5 text-xs text-slatex-600 leading-relaxed">Publish Gilbert cost-factor guidance, treatment comparison matrices, visiting oral surgeon disclosures (Dr. Pratt), and Dr. Richtsteig's medical-review attribution to capture high-intent conversational queries.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slatex-50 border border-slatex-200">
+            <span class="text-xs font-bold uppercase text-slatex-700">Rank 04 • Long-Term Impact</span>
+            <h4 class="font-semibold text-slatex-900 mt-1 text-sm">Social, Multi-Engine &amp; Local PR</h4>
+            <p class="mt-1.5 text-xs text-slatex-600 leading-relaxed">Launch verified social channels, claim Apple Maps/Bing Places/Yelp, and build Gilbert Chamber and local editorial mentions for durable third-party corroboration.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Four Synthesis Buckets -->
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-2xl border border-sage-200 p-6 shadow-sm">
+          <h3 class="font-display font-bold text-sage-800 text-base sm:text-lg mb-2">Key Strengths to Maintain &amp; Preserve</h3>
+          <p class="text-sm text-slatex-600 leading-relaxed">
+            Protect and build upon the <strong>Zocdoc ownership-transition bridge</strong> ("formerly Willowview Dental") and 4.99-star review momentum, the <strong>explicit 12-carrier PPO and Cherry financing disclosures</strong>, the <strong>East Valley city-by-city driving directions</strong>, the <strong>MyOryx online booking integration</strong>, and the <strong>clinical FAQ, risk, and alternative depth</strong> established on <code class="text-xs bg-slatex-100 px-1 rounded">/services/root-canals/</code>.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-clinical-200 p-6 shadow-sm">
+          <h3 class="font-display font-bold text-clinical-800 text-base sm:text-lg mb-2">Immediate High-Efficiency Optimizations</h3>
+          <p class="text-sm text-slatex-600 leading-relaxed">
+            Update Dr. Richtsteig's individual NPPES address and phone, claim and scrub the WebMD profile, strengthen and validate JSON-LD schema across core pages, standardize static NAP to <code class="text-xs bg-slatex-100 px-1 rounded">(602) 842-6550</code>, add Dr. Richtsteig's AZ license number and visiting surgeon Dr. Pratt's relationship on-site, and correct the Spanish URL slug (<code class="text-xs bg-slatex-100 px-1 rounded">odontologa</code> to <code class="text-xs bg-slatex-100 px-1 rounded">odontologo</code>).
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slatex-200 p-6 shadow-sm">
+          <h3 class="font-display font-bold text-slatex-900 text-base sm:text-lg mb-2">Strategic Long-Term Growth Opportunities</h3>
+          <p class="text-sm text-slatex-600 leading-relaxed">
+            Evolve the website beyond standardized agency templates into a differentiated East Valley clinical authority hub through Dr. Richtsteig-authored case walkthroughs, structured treatment comparisons, Gilbert fee-transparency guides, sustained post-visit review generation, and verifiable local civic and educational partnerships that distinguish independent doctor-owned care from regional DSOs.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slatex-200 p-6 shadow-sm bg-slatex-50/40">
+          <h3 class="font-display font-bold text-slatex-700 text-base sm:text-lg mb-2">Secondary Noise to Deprioritize</h3>
+          <p class="text-sm text-slatex-600 leading-relaxed">
+            Avoid expending effort on low-impact scraped or international directories (such as Yandex Maps or Wheree) ahead of NPPES, GBP, Apple Maps, Bing Places, and WebMD; discard legacy footer keyword blocks (<code class="text-xs bg-slatex-100 px-1 rounded">Dental Services 85295</code>) that add noise without aiding generative extraction; and avoid treating JSON-LD schema as a standalone visibility lever—schema clarifies verified facts for machines, while sustained AI recommendations depend on corroborated external trust and current patient consensus.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slatex-200 py-8 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slatex-500">
+      <div>
+        <span class="font-semibold text-slatex-700">Generative Engine Optimization &amp; Entity Evaluation</span> • Signature Dental Care (<code class="bg-slatex-100 px-1 rounded">signaturedentalaz.com</code>)
+      </div>
+      <div>
+        5340 S Power Rd, Suite 104, Gilbert, AZ 85295 • Independent Evidence-Based Audit
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Filtering & Navigation Script -->
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+    }
+
+    // Scorecard filter logic
+    const scButtons = document.querySelectorAll('.sc-btn');
+    const scRows = document.querySelectorAll('#scorecardBody tr');
+    scButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        scButtons.forEach(b => {
+          b.classList.remove('bg-clinical-600', 'text-white');
+          b.classList.add('bg-white', 'text-slatex-700', 'border', 'border-slatex-200');
+        });
+        btn.classList.remove('bg-white', 'text-slatex-700', 'border', 'border-slatex-200');
+        btn.classList.add('bg-clinical-600', 'text-white');
+
+        scRows.forEach(row => {
+          const rating = row.getAttribute('data-rating');
+          if (filter === 'all' || rating === filter) {
+            row.classList.remove('hidden');
+          } else {
+            row.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Evaluation Matrix priority filter logic
+    const mxButtons = document.querySelectorAll('.mx-btn');
+    const mxRows = document.querySelectorAll('#matrixBody tr');
+    mxButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const priority = btn.getAttribute('data-priority');
+        mxButtons.forEach(b => {
+          b.classList.remove('bg-clinical-600', 'text-white');
+          b.classList.add('bg-white', 'text-slatex-700', 'border', 'border-slatex-200');
+        });
+        btn.classList.remove('bg-white', 'text-slatex-700', 'border', 'border-slatex-200');
+        btn.classList.add('bg-clinical-600', 'text-white');
+
+        mxRows.forEach(row => {
+          const rowPriority = row.getAttribute('data-priority');
+          if (priority === 'all' || rowPriority === priority) {
+            row.classList.remove('hidden');
+          } else {
+            row.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
